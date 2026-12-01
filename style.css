@@ -1,0 +1,447 @@
+body {
+
+  background-image: url(portada.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 100vh;
+
+}
+
+.escena1 {
+
+  background-image: url(maxcasa.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 100vh;
+  width: 100vw;
+
+}
+
+.escena2 {
+
+  background-image: url(fondoescenaelegisromper.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 100vh;
+  width: 100vw;
+
+}
+
+.escena3 {
+
+  background-image: url(seescapo.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 100vh;
+  width: 100vw;
+
+}
+
+.escena4 {
+
+  background-image: url(fondoescena4.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 100vh;
+  width: 100vw;
+}
+
+.escena5 {
+
+  background-image: url(fondoescena5.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 100vh;
+  width: 100vw;
+
+}
+
+.escena6 {
+
+  background-image: url(fondoescena6.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 100vh;
+  width: 100vw;
+
+}
+
+.escena7 {
+
+  background-image: url(fondoescena6.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 100vh;
+  width: 100vw;
+
+}
+
+.escena8 {
+
+  background-image: url(maxvsgatos.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 100vh;
+  width: 100vw;
+
+}
+
+.escena9 {
+
+  background-image: url(gatosdelavieja.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 100vh;
+  width: 100vw;
+
+}
+
+
+
+.escena10 {
+
+  background-image: url(fondoescena10.html);
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 100vh;
+  width: 100vw;
+
+}
+
+.escenakatie {
+
+  background-image: url(fondoescenakatie.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 100vh;
+  width: 100vw;
+
+}
+
+.elfinal {
+
+  background-image: url(finalfotoconelnene.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 100vh;
+  width: 100vw;
+
+}
+
+.campo {
+
+  background-image: url(finalcampo.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 100vh;
+  width: 100vw;
+
+}
+
+.cloaca {
+
+  background-image: url(fondocloaca.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 100vh;
+  width: 100vw;
+
+}
+
+/* saaca la fuente tipo película animada directamente desde css */
+@import url('https://googleapis.com');
+
+body,
+html {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  font-family: 'Fredoka', sans-serif;
+}
+
+/* titulo diseño */
+h1,
+.titulo {
+  position: fixed;
+  top: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 90%;
+  text-align: center;
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: #ffffff;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  -webkit-text-stroke: 2px #1b4f72;
+  text-shadow: 0 6px 0 #1b4f72, 0 12px 20px rgba(0, 0, 0, 0.5);
+  margin: 0;
+  z-index: 10;
+}
+
+.es1h {
+  position: fixed;
+  top: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 90%;
+  text-align: center;
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: #ff7070;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  -webkit-text-stroke: 2px #be204f;
+  text-shadow: 0 6px 0 #be204f, 0 12px 20px rgba(0, 0, 0, 0.5);
+  margin: 0;
+  z-index: 10;
+}
+
+/* diseño del botón y que esté centrado*/
+button,
+input[type="button"],
+input[type="submit"],
+.boton-iniciar {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  background: linear-gradient(180deg, #ff00b38e 0%, #6f00ff 100%);
+  color: #ffffff;
+  font-family: 'Fredoka', sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  padding: 18px 50px;
+  border: 4px solid #ffffff;
+  border-radius: 50px;
+  box-shadow: 0 8px 0 #6f00ff, 0 15px 25px rgba(0, 0, 0, 0.4);
+  cursor: pointer;
+  transition: all 0.15s ease;
+  z-index: 10;
+}
+
+/* cuando pasas el mouse */
+button:hover,
+input[type="button"]:hover,
+input[type="submit"]:hover,
+.boton-iniciar:hover {
+  transform: translate(-50%, -54%) scale(1.05);
+  background: linear-gradient(180deg, #6f00ff 0%, #ff00b38e 100%);
+  box-shadow: 0 10px 0 #ff00b3c4, 0 20px 30px rgba(0, 0, 0, 0.5);
+}
+
+/*cuando hacer clic */
+button:active,
+input[type="button"]:active,
+input[type="submit"]:active,
+.boton-iniciar:active {
+  transform: translate(-50%, -46%);
+  box-shadow: 0 3px 0 #ff00b38e, 0 8px 15px rgba(0, 0, 0, 0.4);
+}
+
+
+.es1p {
+
+  color: #ffffff;
+}
+
+.es1h3 {
+
+  color: #ffffff;
+  background-color: #be204f;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: end;
+}
+
+.es2h3 {
+
+  color: black;
+  background-color: yellow;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: end;
+}
+
+.es3h3 {
+
+  color: #ffffff;
+  background-color: rgb(241, 72, 100);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: end;
+}
+
+.es4h3 {
+
+  color: rgb(255, 255, 255);
+  font-size: x-large;
+  -webkit-text-stroke: 0.7px rgb(255, 196, 0);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: end;
+}
+
+.es5h3 {
+
+  color: rgb(255, 255, 255);
+  border-color: green;
+  font-size: x-large;
+  box-shadow: inset;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: end;
+  -webkit-text-stroke: 1px green;
+}
+
+.es6h3 {
+
+  color: white;
+  font-size: x-large;
+  box-shadow: inset;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: end;
+  -webkit-text-stroke: 1px brown;
+}
+
+.eskh3 {
+
+  color: white;
+  font-size: x-large;
+  box-shadow: inset;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: end;
+  -webkit-text-stroke: 1px rgb(110, 42, 165);
+}
+
+
+
+.contenedorescena1 {
+  display: flex;
+  flex-direction: row;
+  /* Obliga a que estén una al lado de la otra */
+  flex-wrap: nowrap;
+  /* Impide que una baje si falta espacio */
+  justify-content: center;
+  align-items: flex-start;
+  gap: 260px;
+  /* Espacio en el medio para Max */
+  margin-top: 130px;
+  /* Espacio arriba para el texto blanco */
+  width: 100%;
+}
+
+.opcion-card {
+  display: flex;
+  flex-direction: column;
+  /* Solo el texto va debajo de su propia foto */
+  align-items: center;
+  text-decoration: none;
+  width: 220px;
+  flex-shrink: 0;
+  /* Evita que se achiquen o deformen */
+  transition: transform 0.25s ease;
+}
+
+.opcion-card:hover {
+  transform: scale(1.07);
+}
+
+.boton-img {
+  width: 170px;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 15px;
+  border: 3px solid white;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.6);
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+}
+
+.texto-opcion {
+  margin-top: 12px;
+  background-color: rgba(0, 0, 0, 0.75);
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  font-weight: bold;
+  text-align: center;
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  line-height: 1.3;
+  width: 100%;
+}
+
+h2 {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  color: white;
+  font-size: xx-large;
+
+}
+
+.h2es4 {
+
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  color: rgb(255, 255, 255);
+  font-size: xx-large;
+  -webkit-text-stroke: 1px rgb(255, 210, 64);
+
+}
+
+.h2es5 {
+
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  color: black;
+  font-size: xx-large;
+  -webkit-text-stroke: 1px green;
+
+}
+
+.h2es6 {
+
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  color: brown;
+  font-size: xx-large;
+  -webkit-text-stroke: 1px rgb(255, 255, 255);
+
+}
+
+.h2esk {
+
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  color: rgb(255, 255, 255);
+  font-size: xx-large;
+  -webkit-text-stroke: 1px rgb(130, 62, 255);
+
+}
+
